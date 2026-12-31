@@ -11,6 +11,11 @@ Yayınlandığında:
 
 Yerel önizleme: klasörde `python3 -m http.server 8000` çalıştırıp http://localhost:8000/ adresini açın.
 
-Görsel: kullanıcı tarafından sağlanan orijinal WebP dosyası değiştirilmeden kullanıldı.
+Görsel: kullanıcı tarafından sağlanan özgün logo tasarımı temel alınarak marka açılımı güncellendi. Logo yazımı S.€.R.D.@.R olarak korunmuştur.
+
+## Serdar marka kimliği
+- İngilizce: Sovereign Extensible Reasoning Digital Assistant — Reliable
+- Slogan: Your Personal Assistant
+- Türkçe: Güvenilir, bağımsız, genişletilebilir, akıl yürütme yeteneğine sahip dijital asistan.
 Site tamamen statiktir. Harici JS/CSS, analitik, hesap veya ödeme altyapısı yoktur.
 Ürün durumu bilinçli olarak geliştirme/test olarak belirtilmiştir. Gizlilik sayfası web sitesi bilgilendirmesidir; uygulamaya özel nihai mağaza politikası yayın öncesinde gerçek uygulama davranışıyla doğrulanmalıdır.
